@@ -25,19 +25,26 @@ The application is built using **Python**, **Scikit-learn**, and **Streamlit** t
 - Data preprocessing using StandardScaler
 - Bilingual questions (English with Somali explanations)
 
+## 📁 Project Structure
 
-# 📂 Project Structure
-
-
+```
 lung-cancer-risk-level-prediction/
 │
 ├── dataset/
+│   └── Lung Cancer Dataset.csv
 │
 ├── images/
+│   ├── Figure_1.png
+│   ├── Figure_2.png
+│   ├── Figure_3.png
+│   └── Figure_4.png
 │
 ├── models/
+│   ├── best_model.pkl
+│   └── scaler.pkl
 │
 ├── response/
+│   └── response.json
 │
 ├── api.py
 ├── app.py
@@ -45,6 +52,7 @@ lung-cancer-risk-level-prediction/
 ├── project_paper.md
 ├── README.md
 └── requirement.txt
+```
 
 # 📊 Dataset Information
 
