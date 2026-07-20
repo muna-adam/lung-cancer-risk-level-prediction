@@ -191,7 +191,7 @@ if st.button("Predict"):
     # st.write("Input Data:")
     # st.dataframe(data)
 
-    st.subheader("Debug Information")
+
 
     # st.write("Model Type:")
     # st.write(type(model))
