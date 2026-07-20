@@ -6,6 +6,10 @@ The **Pulmonary Disease Prediction System** is a Machine Learning web applicatio
 
 The application is built using **Python**, **Scikit-learn**, and **Streamlit** to provide a simple and interactive interface for users.
 
+## 🌐 Live Demo
+
+👉 **[Open the Pulmonary Disease Prediction App](https://lung-cancer-risk-level-prediction-lgupfmk5mjpvdswn4oeso3.streamlit.app/)**
+
 # 🎯 Objectives
 
 - Predict pulmonary disease risk using Machine Learning.
