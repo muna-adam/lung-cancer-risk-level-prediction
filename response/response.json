@@ -1,0 +1,33 @@
+{
+  "patient": {
+    "age": 55,
+    "gender": "Male",
+    "smoking": "Yes",
+    "finger_discoloration": "Yes",
+    "mental_stress": "Yes",
+    "exposure_to_pollution": "Yes",
+    "long_term_illness": "Yes",
+    "energy_level": 45.5,
+    "immune_weakness": "Yes",
+    "breathing_issue": "Yes",
+    "alcohol_consumption": "No",
+    "throat_discomfort": "Yes",
+    "oxygen_saturation": 90.0,
+    "chest_tightness": "Yes",
+    "family_history": "Yes",
+    "smoking_family_history": "Yes",
+    "stress_immune": "Yes"
+  },
+  "prediction": {
+    "result": "Pulmonary Disease",
+    "prediction_code": 1,
+    "risk_level": "High",
+    "confidence": 86.0,
+    "class_probabilities": {
+      "No Pulmonary Disease": 14.0,
+      "Pulmonary Disease": 86.0
+    }
+  },
+  "status": "success",
+  "message": "Prediction completed successfully."
+}
